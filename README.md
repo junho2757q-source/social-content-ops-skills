@@ -35,14 +35,12 @@ Prompt:
 Real runs, saved as-is: [`examples/`](examples/).
 
 ## Want the rest?
-The **Full Pack** ($29) adds 6 more skills: reply targeting, carousel scripts, content repurposing, brand voice, performance review, and Buffer/n8n scheduling handoff.
-The **Pro Pack** ($79) adds profile audit and launch-week planner, plus scripts (hook scorer, metrics report, calendar CSV generator, skill validator), checklists, and sample data so everything runs out of the box.
+**Social Content Ops — Complete** ($15, one-time) has all 12 skills: these 4 plus reply targeting, carousel scripts, content repurposing, brand voice, performance review, Buffer/n8n scheduling handoff, profile audit and launch-week planner. It also includes 4 Python scripts (metrics report, calendar CSV, hook scorer, skill validator), checklists and labelled sample data. Refund within 14 days if it doesn't work as described.
 
-→ Full Pack: https://eleanorwithtaste.gumroad.com/l/social-content-ops-full
-→ Pro Pack: https://eleanorwithtaste.gumroad.com/l/social-content-ops-pro
+→ Complete: https://eleanorwithtaste.gumroad.com/l/social-content-ops-full
 
 ## Rules these skills follow
-- No invented numbers, results, or testimonials. If you don't give proof, the output doesn't claim any.
+- Designed not to invent numbers, results, or testimonials: if you don't give proof, the skills are told not to claim any. They are AI outputs, so check numbers before you post.
 - No posting on your behalf. They write and check; you publish (or hand off to your scheduler).
 
 ## License
